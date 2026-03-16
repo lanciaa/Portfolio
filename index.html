@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Marc Lancia – Full Stack Developer & AI/ML Enthusiast. Portfolio showcasing web development, machine learning, and creative design projects." />
+  <title>Marc Lancia | Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <!-- ─── NAV ─────────────────────────────────────────── -->
+  <nav id="navbar" aria-label="Main Navigation">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo" id="nav-logo">ML<span class="logo-dot">.</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#creative">Creative</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ─── HERO ─────────────────────────────────────────── -->
+  <section id="hero" class="hero">
+    <div class="hero-bg-image" aria-hidden="true"></div>
+    <canvas id="particles-canvas" aria-hidden="true"></canvas>
+    <div class="hero-content" data-aos="fade-up">
+      <p class="hero-greeting">Hello, World! 👋</p>
+      <h1 class="hero-title">
+        I'm <span class="highlight">Marc Lancia</span>
+      </h1>
+      <div class="hero-typewriter-wrapper">
+        <span class="typewriter-prefix">I build </span>
+        <span class="typewriter" id="typewriter" aria-live="polite"></span>
+        <span class="typewriter-cursor" aria-hidden="true">|</span>
+      </div>
+      <p class="hero-sub">
+        Full Stack Developer · AI/ML Enthusiast · Creative Technologist
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary" id="view-projects-btn">View Projects</a>
+        <a href="#contact" class="btn btn-outline" id="contact-btn">Get In Touch</a>
+      </div>
+      <div class="hero-scroll-hint" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── ABOUT ─────────────────────────────────────────── -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="section-label" data-aos="fade-right">About Me</div>
+      <div class="about-grid">
+        <div class="about-text" data-aos="fade-right" data-aos-delay="100">
+          <h2 class="section-title">Passionate Developer &amp;<br/>Creative Problem Solver</h2>
+          <p>
+            I'm a Full Stack Developer with a strong foundation in <strong>Python</strong> and <strong>PHP</strong>, 
+            specializing in building intelligent, scalable web applications. My work bridges the gap between 
+            complex back-end logic and beautiful front-end experiences.
+          </p>
+          <p>
+            Beyond development, I bring a creative edge through years of experience in <strong>graphic design</strong> 
+            and <strong>video editing</strong> — enabling me to craft digital products that are both technically 
+            robust and visually compelling.
+          </p>
+          <p>
+            I'm currently expanding my expertise into <strong>SAP (Systems, Applications &amp; Products)</strong>, 
+            building enterprise-level knowledge to complement my development skill set.
+          </p>
+          <div class="about-stats">
+            <div class="stat-item" id="stat-projects">
+              <span class="stat-number" data-target="3">0</span>
+              <span class="stat-label">Live Projects</span>
+            </div>
+            <div class="stat-item" id="stat-langs">
+              <span class="stat-number" data-target="5">0</span>
+              <span class="stat-label">Tech Stacks</span>
+            </div>
+            <div class="stat-item" id="stat-creative">
+              <span class="stat-number" data-target="2">0</span>
+              <span class="stat-label">Creative Disciplines</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual" data-aos="fade-left" data-aos-delay="200">
+          <div class="about-card-stack">
+            <div class="about-glow-ring" aria-hidden="true"></div>
+            <div class="about-avatar" id="avatar-box" aria-label="Developer avatar">
+              <span class="avatar-initials">ML</span>
+            </div>
+            <div class="floating-badge badge-python" aria-hidden="true">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="" width="22" height="22"/>
+              Python
+            </div>
+            <div class="floating-badge badge-php" aria-hidden="true">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="" width="22" height="22"/>
+              PHP
+            </div>
+            <div class="floating-badge badge-sap" aria-hidden="true">
+              📊 SAP (Learning)
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SKILLS ─────────────────────────────────────────── -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <div class="section-label" data-aos="fade-right">What I Know</div>
+      <h2 class="section-title centered" data-aos="fade-up">Technical Skills &amp; Expertise</h2>
+      <p class="section-sub centered" data-aos="fade-up" data-aos-delay="100">
+        A versatile toolkit spanning back-end systems, front-end craft, AI/ML, and creative production.
+      </p>
+
+      <div class="skills-grid" data-aos="fade-up" data-aos-delay="150">
+
+        <!-- Python -->
+        <div class="skill-card" id="skill-python">
+          <div class="skill-icon-wrap python-bg">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="36" height="36"/>
+          </div>
+          <h3>Python</h3>
+          <p>Advanced proficiency — machine learning (TensorFlow/Keras), data processing, automation scripts, and REST APIs with Flask/Django.</p>
+          <div class="skill-bar-container"><div class="skill-bar" data-width="90" style="--bar-color: #3b82f6;"></div></div>
+        </div>
+
+        <!-- PHP -->
+        <div class="skill-card" id="skill-php">
+          <div class="skill-icon-wrap php-bg">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP" width="36" height="36"/>
+          </div>
+          <h3>PHP</h3>
+          <p>Solid expertise building full-featured web applications, REST APIs, authentication systems, and database-driven backends.</p>
+          <div class="skill-bar-container"><div class="skill-bar" data-width="85" style="--bar-color: #8b5cf6;"></div></div>
+        </div>
+
+        <!-- Django -->
+        <div class="skill-card" id="skill-django">
+          <div class="skill-icon-wrap django-bg">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" alt="Django" width="36" height="36"/>
+          </div>
+          <h3>Django</h3>
+          <p>Built production-grade web apps using Django's ORM, admin interface, authentication and MVT architecture — including K-Means clustering integration.</p>
+          <div class="skill-bar-container"><div class="skill-bar" data-width="80" style="--bar-color: #10b981;"></div></div>
+        </div>
+
+        <!-- AI / ML -->
+        <div class="skill-card" id="skill-ml">
+          <div class="skill-icon-wrap ml-bg">
+            <span style="font-size:36px; line-height:1;">🧠</span>
+          </div>
+          <h3>AI / Machine Learning</h3>
+          <p>CNN model design, training, and deployment for real-world classification tasks. Experience with TensorFlow, Keras, and model evaluation metrics.</p>
+          <div class="skill-bar-container"><div class="skill-bar" data-width="75" style="--bar-color: #f59e0b;"></div></div>
+        </div>
+
+        <!-- Web (HTML/CSS/JS) -->
+        <div class="skill-card" id="skill-web">
+          <div class="skill-icon-wrap web-bg">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML" width="30" height="30"/>
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS" width="30" height="30"/>
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JS" width="28" height="28"/>
+          </div>
+          <h3>HTML · CSS · JavaScript</h3>
+          <p>Responsive, accessible, and animated user interfaces with clean markup and modern CSS. Comfortable with component-based patterns and ES6+.</p>
+          <div class="skill-bar-container"><div class="skill-bar" data-width="88" style="--bar-color: #ef4444;"></div></div>
+        </div>
+
+        <!-- SAP -->
+        <div class="skill-card" id="skill-sap">
+          <div class="skill-icon-wrap sap-bg">
+            <span style="font-size:36px; line-height:1;">📊</span>
+          </div>
+          <h3>SAP <span class="badge-learning">Learning</span></h3>
+          <p>Currently pursuing SAP knowledge — exploring enterprise resource planning modules to expand my skill set into the enterprise software domain.</p>
+          <div class="skill-bar-container"><div class="skill-bar" data-width="30" style="--bar-color: #06b6d4;"></div></div>
+        </div>
+
+        <!-- Graphics Design -->
+        <div class="skill-card" id="skill-graphics">
+          <div class="skill-icon-wrap gfx-bg">
+            <span style="font-size:36px; line-height:1;">🎨</span>
+          </div>
+          <h3>Graphic Design</h3>
+          <p>Extensive experience with digital illustration, branding, UI mockups, poster design, and visual content creation for social media and print.</p>
+          <div class="skill-bar-container"><div class="skill-bar" data-width="85" style="--bar-color: #ec4899;"></div></div>
+        </div>
+
+        <!-- Video Editing -->
+        <div class="skill-card" id="skill-video">
+          <div class="skill-icon-wrap vid-bg">
+            <span style="font-size:36px; line-height:1;">🎬</span>
+          </div>
+          <h3>Video Editing</h3>
+          <p>Professional-level video post-production including color grading, motion graphics, transitions, and storytelling for digital media.</p>
+          <div class="skill-bar-container"><div class="skill-bar" data-width="82" style="--bar-color: #f97316;"></div></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── PROJECTS ─────────────────────────────────────────── -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <div class="section-label" data-aos="fade-right">My Work</div>
+      <h2 class="section-title centered" data-aos="fade-up">Featured Projects</h2>
+      <p class="section-sub centered" data-aos="fade-up" data-aos-delay="100">
+        Real-world applications solving real-world problems — from AI health diagnostics to government information systems.
+      </p>
+
+      <div class="projects-grid">
+
+        <!-- Project 1: SkinDetect -->
+        <article class="project-card featured" id="project-skindetect" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-image-wrap">
+            <img src="assets/skindetect.png" alt="SkinDetect Mobile App showing skin analysis results" class="project-img" onerror="this.parentElement.classList.add('no-img')" />
+            <div class="project-overlay">
+              <div class="project-tags">
+                <span class="tag">Python</span>
+                <span class="tag">TensorFlow</span>
+                <span class="tag">CNN</span>
+                <span class="tag">AI/ML</span>
+              </div>
+            </div>
+            <div class="project-badge-featured">⭐ Featured</div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">SkinDetect – AI Skin Condition Classifier</h3>
+            <p class="project-desc">
+              A machine learning-powered mobile application that detects <strong>Chickenpox-infected skin</strong> 
+              vs. <strong>normal/healthy skin</strong> using a Convolutional Neural Network (CNN). 
+              The model achieves strong validation accuracy and provides users with real-time 
+              probability scores and professional health tips.
+            </p>
+            <ul class="project-highlights">
+              <li>🔬 Custom CNN trained with 30+ epochs</li>
+              <li>📊 Model accuracy, precision, recall metrics visualized</li>
+              <li>📱 Mobile-friendly result display with 98% confidence score</li>
+              <li>🧠 Built with Python, TensorFlow &amp; Keras</li>
+            </ul>
+            <div class="project-actions">
+              <a href="https://github.com/lanciaa/Chickenpox-Detector.git" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" id="skindetect-github-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.942.359.31.678.921.678 1.856 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+                View on GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: Barangay IMS -->
+        <article class="project-card" id="project-barangay" data-aos="fade-up" data-aos-delay="200">
+          <div class="project-image-wrap">
+            <img src="assets/barangay.png" alt="Barangay Information Management System dashboard" class="project-img" onerror="this.parentElement.classList.add('no-img')" />
+            <div class="project-overlay">
+              <div class="project-tags">
+                <span class="tag">Python</span>
+                <span class="tag">Django</span>
+                <span class="tag">K-Means</span>
+                <span class="tag">PostgreSQL</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Barangay Information Management System</h3>
+            <p class="project-desc">
+              A comprehensive web-based information system built for <strong>Barangay Carmen</strong>. 
+              Manages residents, households, officials, documents, and blotter records — 
+              enhanced with a <strong>K-Means clustering algorithm</strong> to analyze and segment 
+              community data for local governance insights.
+            </p>
+            <ul class="project-highlights">
+              <li>🏛️ Full CRUD for residents, households, officials &amp; documents</li>
+              <li>📊 K-Means clustering for community data analytics</li>
+              <li>🔐 Role-based user authentication system</li>
+              <li>🐍 Django MVT architecture + responsive UI</li>
+            </ul>
+            <div class="project-actions">
+              <a href="https://github.com/lanciaa/barangay-information-management-system.git" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" id="barangay-github-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.942.359.31.678.921.678 1.856 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+                View on GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3: DICT Job Portal -->
+        <article class="project-card" id="project-jobportal" data-aos="fade-up" data-aos-delay="300">
+          <div class="project-image-wrap">
+            <img src="assets/jobportal.png" alt="DICT Job Portal homepage" class="project-img" onerror="this.parentElement.classList.add('no-img')" />
+            <div class="project-overlay">
+              <div class="project-tags">
+                <span class="tag">PHP</span>
+                <span class="tag">MySQL</span>
+                <span class="tag">Government</span>
+                <span class="tag">OJT</span>
+              </div>
+            </div>
+            <div class="project-badge-featured" style="background: linear-gradient(135deg, #f59e0b, #d97706);">🏛️ Gov't Project</div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">DICT Job Portal</h3>
+            <p class="project-desc">
+              A full-featured job portal developed during my <strong>On-the-Job Training (OJT)</strong> at DICT 
+              (Department of Information and Communications Technology). Built for the agency's recruitment 
+              needs — currently undergoing official approval and multiple security audits before public launch.
+            </p>
+            <ul class="project-highlights">
+              <li>🔍 Job search with keyword and location filtering</li>
+              <li>👤 User registration, login &amp; profile management</li>
+              <li>🏛️ Commissioned by a government agency (DICT)</li>
+              <li>🔒 Pending multi-stage security review for launch</li>
+            </ul>
+            <div class="project-actions">
+              <a href="https://github.com/elbernberdera/Job-Portal.git" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" id="jobportal-github-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.942.359.31.678.921.678 1.856 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+                View on GitHub
+              </a>
+              <span class="status-badge pending">🔒 Pending Launch</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CREATIVE ─────────────────────────────────────────── -->
+  <section id="creative" class="section creative-section">
+    <div class="container">
+      <div class="section-label" data-aos="fade-right">Beyond Code</div>
+      <h2 class="section-title centered" data-aos="fade-up">Creative Portfolio</h2>
+      <p class="section-sub centered" data-aos="fade-up" data-aos-delay="100">
+        I bring an artistic sensibility to everything I create — from pixel-perfect UI design to 
+        cinematic video production. Explore my full creative work on Google Drive.
+      </p>
+
+      <div class="creative-cards" data-aos="fade-up" data-aos-delay="200">
+        <div class="creative-card" id="creative-graphics">
+          <div class="creative-icon">🎨</div>
+          <h3>Graphic Design</h3>
+          <p>
+            Digital illustrations, brand identities, social media assets, posters, and UI mockups. 
+            I combine aesthetic sensibility with purposeful visual communication.
+          </p>
+          <ul class="creative-list">
+            <li>✦ Brand Identity &amp; Logo Design</li>
+            <li>✦ Social Media Content</li>
+            <li>✦ UI/UX Mockups &amp; Wireframes</li>
+            <li>✦ Digital Illustrations</li>
+          </ul>
+        </div>
+        <div class="creative-card" id="creative-video">
+          <div class="creative-icon">🎬</div>
+          <h3>Video Editing</h3>
+          <p>
+            Professional post-production work including color grading, motion graphics, storytelling-driven 
+            edits, and digital media content for various platforms.
+          </p>
+          <ul class="creative-list">
+            <li>✦ Color Grading &amp; Correction</li>
+            <li>✦ Motion Graphics &amp; Titles</li>
+            <li>✦ Short Film &amp; Event Production</li>
+            <li>✦ Social Media Video Content</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="creative-cta" data-aos="fade-up" data-aos-delay="300">
+        <p>See the full body of work on Google Drive</p>
+        <a href="https://drive.google.com/drive/folders/1HQEkkSp5iFspYB2iK5WMUB9byx16bhce?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-creative" id="creative-drive-btn">
+          <svg width="20" height="20" viewBox="0 0 87.3 78" fill="currentColor" aria-hidden="true" style="margin-right:8px">
+            <path d="M6.6 66.85l3.85 6.65c.8 1.4 1.95 2.5 3.3 3.3L28 55H0c0 1.55.4 3.1 1.2 4.5z" fill="#0066da"/>
+            <path d="M43.65 25L29.35 0c-1.35.8-2.5 1.9-3.3 3.3L1.2 50.5c-.8 1.4-1.2 2.95-1.2 4.5h28z" fill="#00ac47"/>
+            <path d="M73.55 76.8c1.35-.8 2.5-1.9 3.3-3.3l1.6-2.75 7.65-13.25c.8-1.4 1.2-2.95 1.2-4.5H59l5.9 12.75z" fill="#ea4335"/>
+            <path d="M43.65 25L58 0H29.35z" fill="#00832d"/>
+            <path d="M59.3 55H28l-14.3 24.8c1.35.8 2.9 1.2 4.5 1.2h50.85c1.6 0 3.15-.45 4.5-1.2z" fill="#2684fc"/>
+            <path d="M73.4 26.5c-.8-1.4-1.95-2.5-3.3-3.3L58 0 43.65 25l15.65 30h27.9c0-1.55-.4-3.1-1.2-4.5z" fill="#ffba00"/>
+          </svg>
+          View Creative Portfolio on Drive
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ─────────────────────────────────────────── -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-label" data-aos="fade-right">Say Hello</div>
+      <div class="contact-grid">
+        <div class="contact-left" data-aos="fade-right" data-aos-delay="100">
+          <h2 class="section-title">Let's Work<br/>Together</h2>
+          <p>
+            Whether you're looking to build a web application, leverage AI/ML solutions, 
+            or need a versatile developer for your team — I'm open to exciting opportunities.
+          </p>
+          <div class="contact-links">
+            <a href="https://github.com/lanciaa" target="_blank" rel="noopener noreferrer" class="contact-link" id="contact-github-link">
+              <div class="contact-link-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.942.359.31.678.921.678 1.856 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              </div>
+              <div>
+                <div class="contact-link-title">GitHub</div>
+                <div class="contact-link-sub">github.com/lanciaa</div>
+              </div>
+            </a>
+            <a href="https://mail.google.com/mail/?view=cm&to=" target="_blank" rel="noopener noreferrer" class="contact-link" id="contact-email-link">
+              <div class="contact-link-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </div>
+              <div>
+                <div class="contact-link-title">Email</div>
+                <div class="contact-link-sub">Open to opportunities</div>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="contact-right" data-aos="fade-left" data-aos-delay="200">
+          <form class="contact-form" id="contact-form" onsubmit="handleFormSubmit(event)">
+            <div class="form-group">
+              <label for="form-name">Your Name</label>
+              <input type="text" id="form-name" name="name" placeholder="John Smith" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="form-email">Email Address</label>
+              <input type="email" id="form-email" name="email" placeholder="john@example.com" required autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="form-message">Message</label>
+              <textarea id="form-message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="form-submit-btn">
+              Send Message
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">ML<span class="logo-dot">.</span></div>
+      <p class="footer-copy">
+        &copy; 2026 Marc Lancia · Built with passion &amp; precision.
+      </p>
+      <div class="footer-links">
+        <a href="https://github.com/lanciaa" target="_blank" rel="noopener noreferrer" id="footer-github">GitHub</a>
+        <a href="https://drive.google.com/drive/folders/1HQEkkSp5iFspYB2iK5WMUB9byx16bhce?usp=sharing" target="_blank" rel="noopener noreferrer" id="footer-drive">Creative Work</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
